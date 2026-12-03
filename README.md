@@ -3,10 +3,21 @@
 <img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
-- 💻 Full-stack developer who loves building web apps and exploring AI/ML.
-- 🐧 Linux enthusiast, comfortable with the terminal and open-source tools.
-- 🌱 Currently learning: Machine Learning, Deep Learning & Cloud/DevOps.
-- ⚡ Strong foundation in C, C++, Python, and JavaScript.
+
+I am **𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵**, a Software Engineering student at Daffodil International University, with a strong interest in Artificial Intelligence, Machine Learning, and Software Development.
+
+My primary focus is on developing a solid foundation in software engineering while exploring intelligent technologies and their real-world applications.
+
+- 🎓 Pursuing a B.Sc. in Software Engineering.
+- 🤖 Focused on **Artificial Intelligence & Machine Learning**.
+- 🧠 Exploring Deep Learning, Large Language Models (LLMs), and Generative AI.
+- ⚙️ Interested in Backend Engineering, System Design, and Scalable Applications.
+- 📊 Developing skills in Data Science, Predictive Modeling, and AI Engineering.
+- 🚀 Exploring MLOps, Model Deployment, and Intelligent System Development.
+
+**𝓕𝓸𝓬𝓾𝓼:** Continuous Learning • Engineering Excellence • Innovation
+
+**𝓥𝓲𝓼𝓲𝓸𝓷:** To design and develop intelligent systems that solve meaningful real-world problems.
 
 ## 📊 GitHub Stats & Trophies
 <p align="center">
