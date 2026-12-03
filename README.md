@@ -1,6 +1,6 @@
 <h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵</h1>
 
-<img src="ascii-anim.gif" alt="Banner" width="100%" />
+<img src="ascii-anim (1).gif" alt="Banner" width="100%" />
 
 ## 📌 About Me
 
