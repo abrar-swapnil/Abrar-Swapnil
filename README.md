@@ -22,7 +22,17 @@ I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering st
 
 💬 Always open to meaningful discussions about AI, software engineering, and technology.
 
-📫 Reach me through LinkedIn or Portfolio.
+📫 **Reach me through**
+
+<p align="left">
+  <a href="https://www.linkedin.com/in/abrar-swapnil/" target="_blank">
+    <img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/>
+  </a>
+  &nbsp;
+  <a href="https://abrar-portfolio1.pages.dev/" target="_blank">
+    <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white" height="35" alt="Portfolio"/>
+  </a>
+</p>
 
 **𝓕𝓸𝓬𝓾𝓼:** Continuous Learning • Engineering Excellence • Innovation
 
