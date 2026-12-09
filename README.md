@@ -4,16 +4,25 @@
 
 ## 📌 About Me
 
-I am **𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵**, a Software Engineering student at Daffodil International University, with a strong interest in Artificial Intelligence, Machine Learning, and Software Development.
+I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering student focused on building software and exploring the engineering behind intelligent systems.
 
-My primary focus is on developing a solid foundation in software engineering while exploring intelligent technologies and their real-world applications.
+🎓 Pursuing a B.Sc. in Software Engineering at Daffodil International University.
 
-- 🎓 Pursuing a B.Sc. in Software Engineering.
-- 🤖 Focused on **Artificial Intelligence & Machine Learning**.
-- 🧠 Exploring Deep Learning, Large Language Models (LLMs), and Generative AI.
-- ⚙️ Interested in Backend Engineering, System Design, and Scalable Applications.
-- 📊 Developing skills in Data Science, Predictive Modeling, and AI Engineering.
-- 🚀 Exploring MLOps, Model Deployment, and Intelligent System Development.
+🤖 Focused on Artificial Intelligence, Machine Learning, and intelligent systems.
+
+💻 Work across Python, software development, backend technologies, and data-driven applications.
+
+🌱 Exploring machine learning, model development, AI-powered applications, and scalable software systems.
+
+🛠️ I enjoy turning complex ideas into functional projects and solving problems through practical engineering.
+
+🐧 Comfortable working in Unix-like environments, particularly macOS and Linux.
+
+🔍 I value clean code, thoughtful architecture, continuous experimentation, and understanding how things work under the hood.
+
+💬 Always open to meaningful discussions about AI, software engineering, and technology.
+
+📫 Reach me through LinkedIn or Portfolio.
 
 **𝓕𝓸𝓬𝓾𝓼:** Continuous Learning • Engineering Excellence • Innovation
 
