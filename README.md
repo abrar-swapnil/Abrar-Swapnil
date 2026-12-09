@@ -28,22 +28,6 @@ I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering st
 
 **𝓥𝓲𝓼𝓲𝓸𝓷:** To design and develop intelligent systems that solve meaningful real-world problems.
 
-## 📊 GitHub Stats & Trophies
-<p align="center">
-  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=abrar-swapnil"><img src="https://www.gitskins.com/api/section/stats?username=abrar-swapnil&theme=github-dark&mode=dark" alt="abrar-swapnil's GitHub Stats" width="49%" /></a> -->
-  <img src="https://streak-stats.demolab.com/?user=abrar-swapnil&theme=nightowl&hide_border=true&cache_seconds=86400" alt="abrar-swapnil's GitHub Streak"  />
-</p>
-
-<!-- <p align="center">
-  <img src="https://www.gitskins.com/api/section/stack?username=abrar-swapnil&theme=github-dark&mode=dark" alt="Top Languages" />
-</p> -->
-<p align="center">
-  <img src="https://www.gitskins.com/api/section/stats?username=abrar-swapnil&theme=github-dark&mode=dark" alt="Abrar Swapnil's GitHub Trophies" />
-</p>
-<p align="center">
-  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=abrar-swapnil&theme=github-dark&mode=dark" alt="abrar-swapnil's Activity Graph" />
-</p>
-
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
