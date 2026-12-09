@@ -28,6 +28,30 @@ I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering st
 
 **𝓥𝓲𝓼𝓲𝓸𝓷:** To design and develop intelligent systems that solve meaningful real-world problems.
 
+## Selected Projects
+
+### [Helix HMS — AI-Assisted Hospital Management System](https://github.com/abrar-swapnil/Helix-HMS)
+A full-stack hospital management platform integrating role-based workflows, real-time updates, AI-assisted patient prioritization, and an LLM-powered chatbot. Features a React frontend, FastAPI backend, MySQL database, and XGBoost-based priority engine.
+
+`React` `FastAPI` `Python` `MySQL` `XGBoost` `Docker` `Ollama`
+
+[Repository](https://github.com/abrar-swapnil/Helix-HMS) · [Live Demo](https://helix-hms.vercel.app/)
+
+### [Dodge Ultimate Arena](https://github.com/abrar-swapnil/Dodge-Ultimate-Arena)
+A browser-based multiplayer arcade game featuring dynamic difficulty progression, boss encounters, interactive combat mechanics, and peer-to-peer multiplayer communication.
+
+`JavaScript` `Node.js` `PeerJS` `WebRTC`
+
+[Repository](https://github.com/abrar-swapnil/Dodge-Ultimate-Arena) · [Live Demo](https://dodge-ultimate-arena.vercel.app/)
+
+### [E-Commerce Sales Analysis](https://github.com/abrar-swapnil/superstore-data-analysis)
+An exploratory data analysis project examining e-commerce sales performance, customer segments, product categories, geographical distribution, and seasonal revenue patterns to derive actionable business insights.
+
+`Python` `Pandas` `NumPy` `Matplotlib` `Seaborn` `Jupyter Notebook`
+
+[Repository](https://github.com/abrar-swapnil/superstore-data-analysis)
+
+
 ## 🛠️ Languages & Tools
 
 > ## Programming Languages
