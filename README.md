@@ -2,25 +2,15 @@
 
 <img src="ascii-anim (1).gif" alt="Banner" width="100%" />
 
-## 📌 About Me
+### About Me
 
-I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering student focused on building software and exploring the engineering behind intelligent systems.
+I'm **Abrar Swapnil**, a Software Engineering student at Daffodil International University, focused on software engineering, artificial intelligence, and machine learning.
 
-🎓 Pursuing a B.Sc. in Software Engineering at Daffodil International University.
+My work spans software engineering, AI/ML development, backend systems, and data-driven applications. I focus on translating technical concepts into functional solutions through structured problem-solving, system design, and hands-on engineering.
 
-🤖 Focused on Artificial Intelligence, Machine Learning, and intelligent systems.
+I'm particularly interested in machine learning systems, intelligent automation, application architecture, and the engineering challenges involved in building reliable software.
 
-💻 Work across Python, software development, backend technologies, and data-driven applications.
-
-🌱 Exploring machine learning, model development, AI-powered applications, and scalable software systems.
-
-🛠️ I enjoy turning complex ideas into functional projects and solving problems through practical engineering.
-
-🐧 Comfortable working in Unix-like environments, particularly macOS and Linux.
-
-🔍 I value clean code, thoughtful architecture, continuous experimentation, and understanding how things work under the hood.
-
-💬 Always open to meaningful discussions about AI, software engineering, and technology.
+I value engineering depth over surface-level implementation, maintainability over quick fixes, and measurable outcomes over complexity for its own sake.
 
 📫 **Reach me through**
 
@@ -28,15 +18,15 @@ I'm 𝓐𝓫𝓻𝓪𝓻 𝓢𝔀𝓪𝓹𝓷𝓲𝓵, a Software Engineering st
   <a href="https://www.linkedin.com/in/abrar-swapnil/" target="_blank">
     <img src="https://skillicons.dev/icons?i=linkedin" width="35" alt="LinkedIn"/>
   </a>
-  &nbsp;
+  &nbsp;&nbsp;
   <a href="https://abrar-portfolio1.pages.dev/" target="_blank">
     <img src="https://img.shields.io/badge/Portfolio-Visit-000000?style=flat-square&logo=vercel&logoColor=white" height="35" alt="Portfolio"/>
   </a>
 </p>
 
-**𝓕𝓸𝓬𝓾𝓼:** Continuous Learning • Engineering Excellence • Innovation
+**Focus:** Software Engineering · AI/ML · Backend Systems · Intelligent Applications
 
-**𝓥𝓲𝓼𝓲𝓸𝓷:** To design and develop intelligent systems that solve meaningful real-world problems.
+**Vision:** Building intelligent software systems engineered for real-world impact, reliability, and scale.
 
 ## Selected Projects
 
