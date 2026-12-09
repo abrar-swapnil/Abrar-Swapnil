@@ -2,7 +2,7 @@
 
 <img src="ascii-anim (1).gif" alt="Banner" width="100%" />
 
-### About Me
+<h2>About Me</h2>
 
 I'm **Abrar Swapnil**, a Software Engineering student at Daffodil International University, focused on software engineering, artificial intelligence, and machine learning.
 
